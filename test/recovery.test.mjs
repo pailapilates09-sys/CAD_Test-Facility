@@ -55,13 +55,26 @@ test('resumed run meets its time window and its checkpoint deltas reconcile to c
  const run=recovery.execution;
  assert.ok(run);
  const end=run.inProgress?recovery.checkedAt:run.stoppedAt;
- const elapsed=(Date.parse(end)-Date.parse(run.startedAt))/60000;
+ const intervals=run.activeIntervals??[[run.startedAt,end]];
+ assert.ok(intervals.length>0);
+ assert.equal(Date.parse(intervals[0][0]),Date.parse(run.startedAt));
+ assert.equal(Date.parse(intervals.at(-1)[1]),Date.parse(end));
+ let activeMs=0;
+ let previousEnd=Date.parse(run.startedAt);
+ for(const [start,stop] of intervals){
+  const from=Date.parse(start),to=Date.parse(stop);
+  assert.ok(from>=previousEnd && to>=from);
+  activeMs+=to-from;
+  previousEnd=to;
+ }
+ const elapsed=activeMs/60000;
+ const pausedMs=Date.parse(end)-Date.parse(run.startedAt)-activeMs;
  assert.ok(elapsed>=0);
  if(run.inProgress)assert.equal(run.stoppedAt,null);
  if(run.durationPolicy==='maximum'){
   assert.ok(Number.isFinite(run.maximumMinutes)&&run.maximumMinutes>0);
   assert.ok(elapsed<=run.maximumMinutes);
-  assert.equal(Date.parse(run.deadline),Date.parse(run.startedAt)+run.maximumMinutes*60000);
+  assert.equal(Date.parse(run.deadline),Date.parse(run.startedAt)+pausedMs+run.maximumMinutes*60000);
   assert.equal(run.maximumWindowRespected,elapsed<=run.maximumMinutes);
  }else{
   if(!run.inProgress)assert.ok(elapsed>=run.minimumMinutes);
