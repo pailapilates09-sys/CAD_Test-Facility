@@ -1,23 +1,23 @@
 export const livePhase = {
-  "phase": "683",
-  "title": "Run 63 verified across four workstreams",
+  "phase": "687",
+  "title": "Run 64 verified across four workstreams",
   "status": "STOPPED_AT_VERIFIED_CHECKPOINT_MAIN_ACKED",
-  "completedAt": "2026-11-28T20:23:50Z",
-  "checkpoint": "MSCH-CORPUS-CP573",
+  "completedAt": "2026-11-29T13:13:55Z",
+  "checkpoint": "MSCH-CORPUS-CP574",
   "before": {
-    "rows": 7222,
-    "files": 6063,
-    "folders": 1159,
-    "pending": 549
-  },
-  "after": {
     "rows": 7230,
     "files": 6071,
     "folders": 1159,
     "pending": 548
   },
+  "after": {
+    "rows": 7236,
+    "files": 6077,
+    "folders": 1159,
+    "pending": 547
+  },
   "completedBatches": 1,
-  "scope": "Four new PDFs, three additional edition-specific verification pages and three signed Kaski rates.",
+  "scope": "Eleven new PDF pages, 32 exam questions visually indexed, and four signed Kaski rates.",
   "providerReadback": "PASS",
   "localRegistration": "VERIFIED",
   "mainAck": "ACKED",
@@ -26,44 +26,44 @@ export const livePhase = {
     "maximumWindowRespected": true,
     "checkpointsPerPhase": 1,
     "maxMinutesPerPhase": 20,
-    "sourceElapsedMinutes": 32.516666666666666,
+    "sourceElapsedMinutes": 11.75,
     "accountUsageRemaining": "Not observable"
   },
   "usageVisibility": "Account usage remaining is not observable here; fixed phase limits bound the work but do not predict exact credits.",
-  "localHighWater": 564,
-  "mainCursor": 564,
-  "nextBatch": "B574",
-  "nextTarget": "60",
-  "newRows": 8,
+  "localHighWater": 565,
+  "mainCursor": 565,
+  "nextBatch": "B575",
+  "nextTarget": "61",
+  "newRows": 6,
   "newFolders": 0,
-  "newFiles": 8,
-  "newKnownBytes": 52178,
-  "sessionStartedAt": "2026-11-27T13:45:50Z",
-  "sessionElapsedMinutes": 32.516666666666666,
-  "knownBytes": 66632251833,
+  "newFiles": 6,
+  "newKnownBytes": 81482,
+  "sessionStartedAt": "2026-11-29T13:02:10Z",
+  "sessionElapsedMinutes": 11.75,
+  "knownBytes": 66632333315,
   "sessionReport": {
-    "startedAt": "2026-11-27T13:45:50Z",
-    "sourceStoppedAt": "2026-11-28T20:23:50Z",
+    "startedAt": "2026-11-29T13:02:10Z",
+    "sourceStoppedAt": "2026-11-29T13:13:55Z",
     "milestones": 1,
     "advancedLanes": 4,
     "MSCS": {
-      "checkpoint": "AQ-CP117 / B105 partial",
-      "beforeHashed": 1146,
-      "afterHashed": 1147,
-      "addedHashes": 1,
-      "pending": 710,
+      "checkpoint": "AQ-CP118 / B105",
+      "beforeHashed": 1147,
+      "afterHashed": 1149,
+      "addedHashes": 2,
+      "pending": 708,
       "physicalRecords": 2187,
-      "local": 37,
-      "mainCursor": 37,
-      "notice": "N34 ACKED",
-      "next": "B105 continuation",
+      "local": 38,
+      "mainCursor": 38,
+      "notice": "N35 ACKED",
+      "next": "B106",
       "status": "READY_BOUNDED_HASH_CONTINUATION",
       "canonicalPromotion": true,
       "pilot": {
-        "verifiedFiles": 1,
-        "verifiedBytes": 2941084,
+        "verifiedFiles": 2,
+        "verifiedBytes": 6883154,
         "distinctContentHashes": 1,
-        "canonicalAdmission": "AQ-CP117 / B105 partial",
+        "canonicalAdmission": "AQ-CP118 / B105",
         "maxFiles": 3,
         "maxIndividualBytes": 5000000,
         "maxCumulativeBytes": 15000000,
@@ -71,10 +71,10 @@ export const livePhase = {
       },
       "nativeExportsPending": 0,
       "storedOriginals": 1857,
-      "storedOriginalsPending": 710,
+      "storedOriginalsPending": 708,
       "nativeExportsVerified": 10,
       "verifiedFormulaSamples": 0,
-      "pageTextPages": 35
+      "pageTextPages": 6
     },
     "LSA": {
       "checkpoint": "CP80 / B080",
@@ -83,20 +83,20 @@ export const livePhase = {
       "addedFolders": 0,
       "addedFiles": 0,
       "addedMetadataBytes": 0,
-      "local": 62,
-      "mainCursor": 62,
-      "notice": "N58 ACKED",
+      "local": 63,
+      "mainCursor": 63,
+      "notice": "N59 ACKED",
       "nativeGridRows": 1500,
       "next": "B081 reconciliation",
       "status": "BASELINE_RECONCILIATION_REQUIRED",
       "pilot": {
-        "verifiedFiles": 2,
-        "verifiedBytes": 5018487,
-        "distinctContentHashes": 2,
+        "verifiedFiles": 0,
+        "verifiedBytes": 0,
+        "distinctContentHashes": 0,
         "canonicalInventoryChanged": false,
-        "newDistinctHashesInIndex": 2
+        "newDistinctHashesInIndex": 0
       },
-      "newIntegrityProofs": 2,
+      "newIntegrityProofs": 0,
       "cumulativeIntegrityProofs": 91,
       "cumulativeVerifiedBytes": 29924010,
       "cumulativeDistinctHashes": 62,
@@ -104,35 +104,37 @@ export const livePhase = {
       "historicalEvidenceFilesCompared": 0,
       "historicalRevisionProbes": 0,
       "currentRootIdentityMatches": 27,
-      "pageTextPages": 19
+      "pageTextPages": 0,
+      "ocrPagesRechecked": 3,
+      "questionsReviewed": 32
     },
     "MSCH": {
-      "checkpoint": "CP573 / B573",
-      "beforeRows": 7222,
-      "afterRows": 7230,
+      "checkpoint": "CP574 / B574",
+      "beforeRows": 7230,
+      "afterRows": 7236,
       "addedFolders": 0,
-      "addedFiles": 8,
-      "addedMetadataBytes": 52178,
-      "pending": 548,
-      "local": 564,
-      "mainCursor": 564,
-      "notice": "N518 ACKED",
-      "next": "B574",
-      "addedRows": 8,
-      "pendingFolders": 548
+      "addedFiles": 6,
+      "addedMetadataBytes": 81482,
+      "pending": 547,
+      "local": 565,
+      "mainCursor": 565,
+      "notice": "N519 ACKED",
+      "next": "B575",
+      "addedRows": 6,
+      "pendingFolders": 547
     },
     "AEC": {
       "status": "NEW_RATES_VERIFIED",
-      "local": 42,
-      "mainCursor": 42,
-      "notice": "N31 ACKED",
-      "newRateWrites": 3,
+      "local": 43,
+      "mainCursor": 43,
+      "notice": "N32 ACKED",
+      "newRateWrites": 4,
       "unitCorrections": 0,
       "priorNapierUnitCorrectionRetained": true,
-      "checkpoint": "G076 PART30",
+      "checkpoint": "G076 PART31",
       "sourceAndSnapshotVerified": true,
       "aecControlCloseoutResumedWithoutRowReplay": false,
-      "next": "G076 PART31",
+      "next": "G076 PART32",
       "recoveredDeferredRates": 0,
       "priorVatFieldsCorrected": 995
     },
@@ -154,26 +156,26 @@ export const livePhase = {
       "pending": 0
     },
     "remaining": [
-      "710 originals lack byte hashes. The two B105 variants require their separate authenticated originals.",
-      "Two historical NEA identities and multiple damaged scan margins remain unresolved.",
-      "Seal profiles, freight and precise effective dates remain unverified.",
-      "548 folders remain queued. Runoff calculations using the disputed expressions remain on hold."
+      "708 originals still lack byte hashes. Independent reference confirms the dimensional discrepancy on the printed z-strain equation.",
+      "Two NEA historical file identities, unreadable marks and independent exam verification remain unresolved.",
+      "Accessory dimensions and grades, rubber seal specifications, freight and effective dates remain unresolved.",
+      "547 folders remain queued. Source model inputs and reach-level computations remain unavailable."
     ],
     "canonicalSourceAdvanceLanes": 3,
     "workUnits": 4,
-    "closedAt": "2026-11-28T20:23:50Z",
+    "closedAt": "2026-11-29T13:13:55Z",
     "pageTextExtraction": {
-      "files": 6,
-      "pages": 61,
+      "files": 2,
+      "pages": 11,
       "pageStates": {
-        "MACHINE_TEXT": 40,
-        "SELECTIVE_OCR_PROVISIONAL": 21
+        "MACHINE_TEXT": 11
       },
-      "ocrPages": 21,
+      "ocrPages": 0,
+      "ocrPagesRechecked": 3,
       "sourceReference": "https://tesseract-ocr.github.io/tessdoc/ImproveQuality.html"
     }
   },
-  "scannedFolders": 565,
+  "scannedFolders": 566,
   "phases": [
     {
       "phase": "01",
@@ -4971,6 +4973,30 @@ export const livePhase = {
       "lane": "AEC / Local / Main",
       "work": "G076 PART30. Three Kaski FY 2083/84 rates RO-2550 through RO-2552 read back from the native master. Two seal quotations remain on hold. Next G076 PART31 / RO-2553.",
       "result": "Native provider readback and Main acknowledgement passed."
+    },
+    {
+      "phase": "684",
+      "lane": "MSCH / Local / Main",
+      "work": "CP574/B574 added six archived Git objects (81,482 bytes). Catalogue 7,236. 547 folders pending. Five Karnali paper pages reviewed. Next B575/61.",
+      "result": "Provider readback and Main acknowledgement passed."
+    },
+    {
+      "phase": "685",
+      "lane": "MSCS / Local / Main",
+      "work": "AQ-CP118 / B105 complete. Two verified original occurrences, one distinct content hash. 1,149 of 1,857 originals verified. Six initial theory pages indexed. Next B106.",
+      "result": "Provider readback and Main acknowledgement passed."
+    },
+    {
+      "phase": "686",
+      "lane": "LSA / Local / Main",
+      "work": "Visual review of three already-indexed scans classified 32 questions. 91 PDF occurrences and 62 hashes remain verified. Two historical NEA identities still require file-level proof.",
+      "result": "Provider readback and Main acknowledgement passed."
+    },
+    {
+      "phase": "687",
+      "lane": "AEC / Local / Main",
+      "work": "G076 PART31. Four signed Kaski benchmark rates RO-2553 through RO-2556 read back from the authoritative master. Next G076 PART32 / RO-2557.",
+      "result": "Provider readback and Main acknowledgement passed."
     }
   ]
 };
