@@ -1,23 +1,23 @@
 export const livePhase = {
-  "phase": "691",
-  "title": "Run 65 verified across four workstreams",
+  "phase": "695",
+  "title": "Run 66 verified across four workstreams",
   "status": "STOPPED_AT_VERIFIED_CHECKPOINT_MAIN_ACKED",
-  "completedAt": "2026-12-05T05:21:38Z",
-  "checkpoint": "MSCH-CORPUS-CP575",
+  "completedAt": "2026-12-12T11:51:08Z",
+  "checkpoint": "MSCH-CORPUS-CP576",
   "before": {
-    "rows": 7236,
-    "files": 6077,
-    "folders": 1159,
-    "pending": 547
-  },
-  "after": {
     "rows": 7242,
     "files": 6083,
     "folders": 1159,
     "pending": 546
   },
+  "after": {
+    "rows": 7254,
+    "files": 6095,
+    "folders": 1159,
+    "pending": 545
+  },
   "completedBatches": 1,
-  "scope": "37 new pages, 27 USGS station records, 22 exam questions and two Kaski seedling rates.",
+  "scope": "47 new pages, four basin comparisons, 78 exam questions and three Kaski seedling rates.",
   "providerReadback": "PASS",
   "localRegistration": "VERIFIED",
   "mainAck": "ACKED",
@@ -26,55 +26,55 @@ export const livePhase = {
     "maximumWindowRespected": true,
     "checkpointsPerPhase": 1,
     "maxMinutesPerPhase": 20,
-    "sourceElapsedMinutes": 18.8,
+    "sourceElapsedMinutes": 21.166666666666668,
     "accountUsageRemaining": "Not observable"
   },
   "usageVisibility": "Account usage remaining is not observable here; fixed phase limits bound the work but do not predict exact credits.",
-  "localHighWater": 566,
-  "mainCursor": 566,
-  "nextBatch": "B576",
-  "nextTarget": "62",
-  "newRows": 6,
+  "localHighWater": 567,
+  "mainCursor": 567,
+  "nextBatch": "B577",
+  "nextTarget": "63",
+  "newRows": 12,
   "newFolders": 0,
-  "newFiles": 6,
-  "newKnownBytes": 13643,
-  "sessionStartedAt": "2026-12-05T05:02:50Z",
-  "sessionElapsedMinutes": 18.8,
-  "knownBytes": 66632346958,
+  "newFiles": 12,
+  "newKnownBytes": 32271,
+  "sessionStartedAt": "2026-12-12T11:29:58Z",
+  "sessionElapsedMinutes": 21.166666666666668,
+  "knownBytes": 66632379229,
   "sessionReport": {
-    "startedAt": "2026-12-05T05:02:50Z",
-    "sourceStoppedAt": "2026-12-05T05:21:38Z",
+    "startedAt": "2026-12-12T11:29:58Z",
+    "sourceStoppedAt": "2026-12-12T11:51:08Z",
     "milestones": 1,
     "advancedLanes": 4,
     "MSCS": {
-      "checkpoint": "AQ-CP119 / B106",
-      "beforeHashed": 1149,
-      "afterHashed": 1152,
+      "checkpoint": "AQ-CP120 / B107",
+      "beforeHashed": 1152,
+      "afterHashed": 1155,
       "addedHashes": 3,
-      "pending": 705,
+      "pending": 702,
       "physicalRecords": 2187,
-      "local": 39,
-      "mainCursor": 39,
-      "notice": "N36 ACKED",
-      "next": "B107",
+      "local": 40,
+      "mainCursor": 40,
+      "notice": "N37 ACKED",
+      "next": "B108",
       "status": "READY_BOUNDED_HASH_CONTINUATION",
       "canonicalPromotion": true,
       "pilot": {
         "verifiedFiles": 3,
-        "verifiedBytes": 12249451,
-        "distinctContentHashes": 2,
-        "canonicalAdmission": "AQ-CP119 / B106",
+        "verifiedBytes": 11587195,
+        "distinctContentHashes": 3,
+        "canonicalAdmission": "AQ-CP120 / B107",
         "maxFiles": 3,
         "maxIndividualBytes": 5000000,
         "maxCumulativeBytes": 15000000,
-        "newDistinctHashesInCorpus": 2
+        "newDistinctHashesInCorpus": 3
       },
       "nativeExportsPending": 0,
       "storedOriginals": 1857,
-      "storedOriginalsPending": 705,
+      "storedOriginalsPending": 702,
       "nativeExportsVerified": 10,
       "verifiedFormulaSamples": 3,
-      "pageTextPages": 19
+      "pageTextPages": 36
     },
     "LSA": {
       "checkpoint": "CP80 / B080",
@@ -83,9 +83,9 @@ export const livePhase = {
       "addedFolders": 0,
       "addedFiles": 0,
       "addedMetadataBytes": 0,
-      "local": 64,
-      "mainCursor": 64,
-      "notice": "N60 ACKED",
+      "local": 65,
+      "mainCursor": 65,
+      "notice": "N61 ACKED",
       "nativeGridRows": 1500,
       "next": "B081 reconciliation",
       "status": "BASELINE_RECONCILIATION_REQUIRED",
@@ -105,36 +105,36 @@ export const livePhase = {
       "historicalRevisionProbes": 0,
       "currentRootIdentityMatches": 27,
       "pageTextPages": 0,
-      "ocrPagesRechecked": 2,
-      "questionsReviewed": 22
+      "ocrPagesRechecked": 8,
+      "questionsReviewed": 78
     },
     "MSCH": {
-      "checkpoint": "CP575 / B575",
-      "beforeRows": 7236,
-      "afterRows": 7242,
+      "checkpoint": "CP576 / B576",
+      "beforeRows": 7242,
+      "afterRows": 7254,
       "addedFolders": 0,
-      "addedFiles": 6,
-      "addedMetadataBytes": 13643,
-      "pending": 546,
-      "local": 566,
-      "mainCursor": 566,
-      "notice": "N520 ACKED",
-      "next": "B576",
-      "addedRows": 6,
-      "pendingFolders": 546
+      "addedFiles": 12,
+      "addedMetadataBytes": 32271,
+      "pending": 545,
+      "local": 567,
+      "mainCursor": 567,
+      "notice": "N521 ACKED",
+      "next": "B577",
+      "addedRows": 12,
+      "pendingFolders": 545
     },
     "AEC": {
       "status": "NEW_RATES_VERIFIED",
-      "local": 44,
-      "mainCursor": 44,
-      "notice": "N33 ACKED",
-      "newRateWrites": 2,
+      "local": 45,
+      "mainCursor": 45,
+      "notice": "N34 ACKED",
+      "newRateWrites": 3,
       "unitCorrections": 0,
       "priorNapierUnitCorrectionRetained": true,
-      "checkpoint": "G076 PART32",
+      "checkpoint": "G076 PART33",
       "sourceAndSnapshotVerified": true,
       "aecControlCloseoutResumedWithoutRowReplay": false,
-      "next": "G076 PART33",
+      "next": "G076 PART34",
       "recoveredDeferredRates": 0,
       "priorVatFieldsCorrected": 995
     },
@@ -156,26 +156,26 @@ export const livePhase = {
       "pending": 0
     },
     "remaining": [
-      "705 of 1,857 stored originals await byte verification. Mathematical glyphs require source images.",
-      "Two historical NEA archive identities, official exam keys and the handwritten date on page 6 remain unresolved.",
+      "702 of 1,857 stored originals await byte verification. Mathematical glyphs require source images.",
+      "Two historical NEA records, exam dates and answer keys still require original evidence.",
       "Freight, exact effective date and seedling size/grade are unspecified. Two rubber quotations remain held.",
-      "546 folders remain queued. USGS coefficients apply to the source study grouping."
+      "545 folders remain queued. The 150 TWh figure is flagged pending clarification."
     ],
     "canonicalSourceAdvanceLanes": 3,
     "workUnits": 4,
-    "closedAt": "2026-12-05T05:21:38Z",
+    "closedAt": "2026-12-12T11:51:08Z",
     "pageTextExtraction": {
       "files": 2,
-      "pages": 37,
+      "pages": 47,
       "pageStates": {
-        "MACHINE_TEXT": 37
+        "MACHINE_TEXT": 47
       },
       "ocrPages": 0,
-      "ocrPagesRechecked": 2,
+      "ocrPagesRechecked": 8,
       "sourceReference": "https://nptel.ac.in/courses/105108070"
     }
   },
-  "scannedFolders": 567,
+  "scannedFolders": 568,
   "phases": [
     {
       "phase": "01",
@@ -5020,6 +5020,30 @@ export const livePhase = {
       "phase": "691",
       "lane": "AEC / Local / Main",
       "work": "G076 PART32. RO-2557 and RO-2558: signed Kaski FY 2083/84 Timur and Satuwa seedlings, NPR 77/piece each. Prior edition separate. Next G076 PART33 / RO-2559.",
+      "result": "Provider readback and Main acknowledgement passed."
+    },
+    {
+      "phase": "692",
+      "lane": "MSCH / Local / Main",
+      "work": "CP576/B576. Twelve archive objects, 32,271 known bytes. 7,254 catalogue rows and 545 folders pending. Eleven article pages reviewed. Mahakali discrepancy flagged. Next B577 folder 63.",
+      "result": "Provider readback and Main acknowledgement passed."
+    },
+    {
+      "phase": "693",
+      "lane": "MSCS / Local / Main",
+      "work": "AQ-CP120/B107. Three distinct original PDFs verified, 1,155 of 1,857 hashed. 36 pages matched NPTEL. Next B108 and course p56.",
+      "result": "Provider readback and Main acknowledgement passed."
+    },
+    {
+      "phase": "694",
+      "lane": "LSA / Local / Main",
+      "work": "Visually indexed 78 exam questions on eight scans. Six full 100-mark scans and two partial scans. Pairing and answers unverified. Two historical NEA identities remain open.",
+      "result": "Provider readback and Main acknowledgement passed."
+    },
+    {
+      "phase": "695",
+      "lane": "AEC / Local / Main",
+      "work": "G076 PART33. RO-2559 through RO-2561. Three signed Kaski FY 2083/84 forestry rates at NPR 8.40, 50 and 68 per piece. Prior FY separate. Next PART34 and RO-2562.",
       "result": "Provider readback and Main acknowledgement passed."
     }
   ]
