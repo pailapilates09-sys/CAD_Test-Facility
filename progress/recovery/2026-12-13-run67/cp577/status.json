@@ -5,9 +5,9 @@
   "lastSourceSessionCompletedAt": "2026-12-13T06:41:37Z",
   "recoveryStatus": "RUN67_VERIFIED_MAIN_ACKED",
   "basis": "Run 66 live bytes, saved receipt and all eleven Drive control hashes reconciled before the batch.",
-  "scope": "49 new pages, 37 exam questions and nine Kaski rates. The combined page index now covers 1,155 pages in 33 PDFs.",
-  "preservedSourceCommit": "75a7ded7833cfaf0f7546acf5f6fd9cf679d398d",
-  "rollbackCommit": "75a7ded7833cfaf0f7546acf5f6fd9cf679d398d",
+  "scope": "49 new pages, 37 exam questions and nine Kaski rates. The combined page index now covers 1,155 pages in 33 PDFs. Thirteen older prices are on hold after review, including 12 in the earlier publication set. One missing ID was restored without a price.",
+  "preservedSourceCommit": "809f721e998e62d7fe726a66c87e0e72a1d5050e",
+  "rollbackCommit": "809f721e998e62d7fe726a66c87e0e72a1d5050e",
   "session": {
     "completedPhases": 699,
     "lastSessionCheckpoints": 1,
@@ -18,7 +18,8 @@
     "CP577/B577. Nine files, 18,449 bytes. 7,263 records and 544 folders pending. Five historical hydropower article pages and one cover checked. Next B578.",
     "AQ-CP121/B108. Three files and two distinct new hashes, now 1,158 of 1,857. Forty course pages matched. Next B109.",
     "B080 provisional. Three practice sheets, 37 unique questions across 300 marks. Repeated panels excluded. Two historical identities remain open.",
-    "G076 PART34. Nine Kaski FY 2083/84 per-piece rates checked against two signed schedules. Different grades kept separate. Next PART35."
+    "G076 PART34. Nine Kaski FY 2083/84 per-piece rates checked against two signed schedules. Different grades kept separate. Next PART35.",
+    "Thirteen older prices are on hold after review, including 12 in the earlier publication set. One missing ID was restored without a price."
   ],
   "lanes": [
     {
@@ -401,8 +402,8 @@
         "mainAck": "ACKED",
         "checkedAt": "2026-12-13T06:41:37Z"
       },
-      "contentExtraction": "Nine per-piece seedling lines. Two Kurilo variants are kept separate.",
-      "blocker": "Freight, exact effective date and seedling size/grade are unspecified. Two rubber quotations remain held.",
+      "contentExtraction": "Nine current per-piece seedling rates recorded separately from the older price review.",
+      "blocker": "Thirteen older prices are on hold after review, including 12 in the earlier publication set. One missing ID was restored without a price. Freight and exact effective dates still need evidence.",
       "next": {
         "batch": "G076 PART35",
         "target": "RO-2571, next seedling row",
@@ -3124,7 +3125,7 @@
       },
       "AEC": {
         "summary": "G076 PART34. Nine Kaski FY 2083/84 per-piece rates checked against two signed schedules. Different grades kept separate. Next PART35.",
-        "pending": "Freight, exact effective date and seedling size/grade are unspecified. Two rubber quotations remain held."
+        "pending": "Thirteen older prices are on hold after review, including 12 in the earlier publication set. One missing ID was restored without a price. Freight and exact effective dates still need evidence."
       }
     },
     "debtClearance": {
@@ -3210,7 +3211,7 @@
         "checkpoint": "G076 PART34",
         "nextBatch": "G076 PART35",
         "nextTarget": "RO-2571, next seedling row",
-        "gate": "Freight, exact effective date and seedling size/grade are unspecified. Two rubber quotations remain held."
+        "gate": "Thirteen older prices are on hold after review, including 12 in the earlier publication set. One missing ID was restored without a price. Freight and exact effective dates still need evidence."
       },
       {
         "id": "MSCH",
@@ -4160,7 +4161,7 @@
       "state": "INCOMPLETE",
       "label": "Three JP owner publication branches",
       "evidence": "Owner repositories are pull-only on this connection. The 973 Kaski IDs in the publication Sheet match GitHub. 129 current Kaski master rates await coordinated release. Three municipal rows and one conflicting price excluded.",
-      "next": "Verify owner branch tips and release reviewed patches with matching source sheet changes. Keep source evidence private.",
+      "next": "Hold estimating release until 12 flagged baseline prices are resolved or excluded. Review the separate 129-row candidate patch and coordinate with the publication Sheet.",
       "references": []
     },
     {
@@ -4435,6 +4436,40 @@
       "label": "Different purchase forms of Kurilo",
       "evidence": "Both signed schedules show separate per-piece prices of NPR 28.30 and 5.70 for the two variants. Nine signed lines checked.",
       "next": "Retain separate identifiers and fiscal series. Do not combine with height or age qualified seedlings.",
+      "references": [
+        {
+          "label": "dcckaski.gov.np",
+          "url": "https://dcckaski.gov.np/detail/53"
+        },
+        {
+          "label": "dcckaski.gov.np",
+          "url": "https://dcckaski.gov.np/detail/22"
+        }
+      ]
+    },
+    {
+      "id": "AEC-G069-ID",
+      "state": "RESOLVED",
+      "label": "Missing historical rate identity",
+      "evidence": "The historical batch JSON, CSV and material identity agree. Restored RO-2383 on hold. All 2,570 observation IDs are now present once. The numerical price remains blank.",
+      "next": "Use the stable ID and check the separate price conflict. Do not create a second observation.",
+      "references": [
+        {
+          "label": "dcckaski.gov.np",
+          "url": "https://dcckaski.gov.np/detail/53"
+        },
+        {
+          "label": "dcckaski.gov.np",
+          "url": "https://dcckaski.gov.np/detail/22"
+        }
+      ]
+    },
+    {
+      "id": "AEC-LEGACY-RATE-CHECK",
+      "state": "UNRESOLVED",
+      "label": "Thirteen archive and schedule price differences",
+      "evidence": "33 older rows checked on FY 2083/84 PDF 34 and 37. 13 readings differ, including 12 already in the pre-existing publication set. All 13 are on hold. No stored price was replaced.",
+      "next": "Independently recheck numerals and units against both signed schedules. Resolve or exclude these records in the owner release. Do not rely on matching IDs alone.",
       "references": [
         {
           "label": "dcckaski.gov.np",
@@ -5013,11 +5048,21 @@
     "newRateRows": 9,
     "nativeLocalMainAcknowledged": true,
     "issueCounts": {
-      "RESOLVED": 25,
-      "UNRESOLVED": 17,
+      "RESOLVED": 26,
+      "UNRESOLVED": 18,
       "INCOMPLETE": 11
     },
     "sourceObjectsMutated": false,
-    "schedulerChanged": false
+    "schedulerChanged": false,
+    "rateAudit": {
+      "checkedAt": "2026-12-13T12:41:47+05:45",
+      "reviewed": 33,
+      "identityRestored": 1,
+      "observations": 2570,
+      "onHoldInReview": 13,
+      "affectedOlderPublishedEntries": 12,
+      "priorAmountsChanged": 0,
+      "statement": "Historical check only. No restored numerical rate admitted."
+    }
   }
 }

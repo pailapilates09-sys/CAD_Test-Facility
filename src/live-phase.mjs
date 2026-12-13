@@ -17,7 +17,7 @@ export const livePhase = {
     "pending": 544
   },
   "completedBatches": 1,
-  "scope": "49 new pages, 37 exam questions and nine Kaski rates. The combined page index now covers 1,155 pages in 33 PDFs.",
+  "scope": "49 new pages, 37 exam questions and nine Kaski rates. The combined page index now covers 1,155 pages in 33 PDFs. Thirteen older prices are on hold after review, including 12 in the earlier publication set. One missing ID was restored without a price.",
   "providerReadback": "PASS",
   "localRegistration": "VERIFIED",
   "mainAck": "ACKED",
@@ -136,7 +136,8 @@ export const livePhase = {
       "aecControlCloseoutResumedWithoutRowReplay": false,
       "next": "G076 PART35",
       "recoveredDeferredRates": 0,
-      "priorVatFieldsCorrected": 995
+      "priorVatFieldsCorrected": 995,
+      "historicalReview": "Thirteen older prices are on hold after review, including 12 in the earlier publication set. One missing ID was restored without a price."
     },
     "sourceContentExtraction": true,
     "sourceMutation": "NONE",
@@ -159,7 +160,7 @@ export const livePhase = {
       "699 of 1,857 stored originals await byte verification. Mathematical glyphs require source images.",
       "Two historical NEA records, exam dates and answer keys still require original evidence.",
       "Freight, exact effective date and seedling size/grade are unspecified. Two rubber quotations remain held.",
-      "544 folders remain queued. The three-hour storage case needs separate assumptions."
+      "Thirteen older prices are on hold after review, including 12 in the earlier publication set. One missing ID was restored without a price. Freight and exact effective dates still need evidence."
     ],
     "canonicalSourceAdvanceLanes": 3,
     "workUnits": 4,
