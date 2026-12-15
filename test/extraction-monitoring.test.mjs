@@ -24,3 +24,20 @@ test('the growth figure starts at zero and does not fill gaps with invented reco
  const html=growthChart([{cp:10,rows:100},{cp:30,rows:300}]);
  assert.ok(html.includes('vertical scale starts at zero'));assert.ok(html.includes('data-cp="10"'));assert.ok(html.includes('data-cp="30"'));assert.ok(!html.includes('data-cp="20"'));
 });
+
+test('page totals, practice count and the release warning reflect the selected checkpoint',()=>{
+ const d=buildMonitoring(status),x=d.indexSummary;
+ assert.ok(x);
+ assert.equal(x.pages,x.byLane.reduce((n,l)=>n+l.pages,0));
+ const batch=status['run'+x.run];
+ assert.equal(x.pages,batch.pageText.mergedUniquePages);
+ assert.equal(x.newPages,batch.pageText.pages);
+ assert.equal(x.masterRows,Object.values(batch.rateAudit.masterStatuses).reduce((a,b)=>a+b,0));
+ assert.deepEqual(x.staleIds,batch.rateAudit.stalePublicIds);
+ const html=renderMonitoring(d,refs);
+ for(const id of x.staleIds)assert.ok(html.includes(id));
+ assert.ok(html.includes(x.held));
+ assert.ok(html.includes(x.questions+' practice questions'));
+ assert.ok(!renderMonitoring({...d,indexSummary:{...x,staleIds:[]}},refs).includes('class="em-caution"'));
+ assert.ok(!renderMonitoring({...d,indexSummary:undefined},refs).includes('id="indexed-evidence"'));
+});

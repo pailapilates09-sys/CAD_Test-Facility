@@ -1,23 +1,23 @@
 export const livePhase = {
-  "phase": "699",
-  "title": "Run 67 verified across four workstreams",
+  "phase": "703",
+  "title": "Run 68 verified across four workstreams",
   "status": "STOPPED_AT_VERIFIED_CHECKPOINT_MAIN_ACKED",
-  "completedAt": "2026-12-13T06:41:37Z",
-  "checkpoint": "MSCH-CORPUS-CP577",
+  "completedAt": "2026-12-15T06:13:25Z",
+  "checkpoint": "MSCH-CORPUS-CP578",
   "before": {
-    "rows": 7254,
-    "files": 6095,
-    "folders": 1159,
-    "pending": 545
-  },
-  "after": {
     "rows": 7263,
     "files": 6104,
     "folders": 1159,
     "pending": 544
   },
+  "after": {
+    "rows": 7270,
+    "files": 6111,
+    "folders": 1159,
+    "pending": 543
+  },
   "completedBatches": 1,
-  "scope": "49 new pages, 37 exam questions and nine Kaski rates. The combined page index now covers 1,155 pages in 33 PDFs. Thirteen older prices are on hold after review, including 12 in the earlier publication set. One missing ID was restored without a price.",
+  "scope": "36 pages added, 36 mock questions reviewed and 9 new rates. The index covers 1,191 pages in 37 PDFs. All 13 historical discrepancies are resolved in the master. The estimating site still shows 12 earlier prices.",
   "providerReadback": "PASS",
   "localRegistration": "VERIFIED",
   "mainAck": "ACKED",
@@ -26,55 +26,57 @@ export const livePhase = {
     "maximumWindowRespected": true,
     "checkpointsPerPhase": 1,
     "maxMinutesPerPhase": 20,
-    "sourceElapsedMinutes": 19.533333333333335,
-    "accountUsageRemaining": "Not observable"
+    "sourceElapsedMinutes": 9.583333333333334,
+    "accountUsageRemaining": "Not observable",
+    "clockBasis": "15 December recovery verification only. The 13 December source session was interrupted. Its full duration is unknown. Publication follows verification."
   },
   "usageVisibility": "Account usage remaining is not observable here; fixed phase limits bound the work but do not predict exact credits.",
-  "localHighWater": 568,
-  "mainCursor": 568,
-  "nextBatch": "B578",
-  "nextTarget": "64",
-  "newRows": 9,
+  "localHighWater": 569,
+  "mainCursor": 569,
+  "nextBatch": "B579",
+  "nextTarget": "65",
+  "newRows": 7,
   "newFolders": 0,
-  "newFiles": 9,
-  "newKnownBytes": 18449,
-  "sessionStartedAt": "2026-12-12T13:22:57Z",
-  "sessionElapsedMinutes": 19.533333333333335,
-  "knownBytes": 66632397678,
+  "newFiles": 7,
+  "newKnownBytes": 29788,
+  "sessionStartedAt": "2026-12-15T06:03:50Z",
+  "sessionElapsedMinutes": 9.583333333333334,
+  "knownBytes": 66632427466,
   "sessionReport": {
-    "startedAt": "2026-12-12T13:22:57Z",
-    "sourceStoppedAt": "2026-12-13T06:41:37Z",
+    "startedAt": "2026-12-15T06:03:50Z",
+    "sourceStoppedAt": "2026-12-15T06:13:25Z",
     "milestones": 1,
     "advancedLanes": 4,
     "MSCS": {
-      "checkpoint": "AQ-CP121 / B108",
-      "beforeHashed": 1155,
-      "afterHashed": 1158,
+      "checkpoint": "AQ-CP122 / B109",
+      "beforeHashed": 1158,
+      "afterHashed": 1161,
       "addedHashes": 3,
-      "pending": 699,
+      "pending": 696,
       "physicalRecords": 2187,
-      "local": 41,
-      "mainCursor": 41,
-      "notice": "N38 ACKED",
-      "next": "B109",
+      "local": 42,
+      "mainCursor": 42,
+      "notice": "N39 ACKED",
+      "next": "B110",
       "status": "READY_BOUNDED_HASH_CONTINUATION",
       "canonicalPromotion": true,
       "pilot": {
         "verifiedFiles": 3,
-        "verifiedBytes": 11556730,
+        "verifiedBytes": 10847080,
         "distinctContentHashes": 2,
-        "canonicalAdmission": "AQ-CP121 / B108",
+        "canonicalAdmission": "AQ-CP122 / B109",
         "maxFiles": 3,
         "maxIndividualBytes": 5000000,
         "maxCumulativeBytes": 15000000,
-        "newDistinctHashesInCorpus": 2
+        "newDistinctHashesInCorpus": 0,
+        "canonicalHashedFiles": 1161
       },
       "nativeExportsPending": 0,
       "storedOriginals": 1857,
-      "storedOriginalsPending": 699,
+      "storedOriginalsPending": 696,
       "nativeExportsVerified": 10,
-      "verifiedFormulaSamples": 6,
-      "pageTextPages": 40
+      "verifiedFormulaSamples": 5,
+      "pageTextPages": 24
     },
     "LSA": {
       "checkpoint": "CP80 / B080",
@@ -83,9 +85,9 @@ export const livePhase = {
       "addedFolders": 0,
       "addedFiles": 0,
       "addedMetadataBytes": 0,
-      "local": 66,
-      "mainCursor": 66,
-      "notice": "N62 ACKED",
+      "local": 67,
+      "mainCursor": 67,
+      "notice": "N63 ACKED",
       "nativeGridRows": 1500,
       "next": "B081 reconciliation",
       "status": "BASELINE_RECONCILIATION_REQUIRED",
@@ -106,38 +108,38 @@ export const livePhase = {
       "currentRootIdentityMatches": 27,
       "pageTextPages": 3,
       "ocrPagesRechecked": 0,
-      "questionsReviewed": 37
+      "questionsReviewed": 36
     },
     "MSCH": {
-      "checkpoint": "CP577 / B577",
-      "beforeRows": 7254,
-      "afterRows": 7263,
+      "checkpoint": "CP578 / B578",
+      "beforeRows": 7263,
+      "afterRows": 7270,
       "addedFolders": 0,
-      "addedFiles": 9,
-      "addedMetadataBytes": 18449,
-      "pending": 544,
-      "local": 568,
-      "mainCursor": 568,
-      "notice": "N522 ACKED",
-      "next": "B578",
-      "addedRows": 9,
-      "pendingFolders": 544
+      "addedFiles": 7,
+      "addedMetadataBytes": 29788,
+      "pending": 543,
+      "local": 569,
+      "mainCursor": 569,
+      "notice": "N523 ACKED",
+      "next": "B579",
+      "addedRows": 7,
+      "pendingFolders": 543
     },
     "AEC": {
       "status": "NEW_RATES_VERIFIED",
-      "local": 46,
-      "mainCursor": 46,
-      "notice": "N35 ACKED",
+      "local": 47,
+      "mainCursor": 47,
+      "notice": "N36 ACKED",
       "newRateWrites": 9,
       "unitCorrections": 0,
       "priorNapierUnitCorrectionRetained": true,
-      "checkpoint": "G076 PART34",
+      "checkpoint": "G076 PART35",
       "sourceAndSnapshotVerified": true,
       "aecControlCloseoutResumedWithoutRowReplay": false,
-      "next": "G076 PART35",
+      "next": "G076 PART36",
       "recoveredDeferredRates": 0,
       "priorVatFieldsCorrected": 995,
-      "historicalReview": "Thirteen older prices are on hold after review, including 12 in the earlier publication set. One missing ID was restored without a price."
+      "historicalReview": "36 pages added, 36 mock questions reviewed and 9 new rates. The index covers 1,191 pages in 37 PDFs. All 13 historical discrepancies are resolved in the master. The estimating site still shows 12 earlier prices."
     },
     "sourceContentExtraction": true,
     "sourceMutation": "NONE",
@@ -157,26 +159,26 @@ export const livePhase = {
       "pending": 0
     },
     "remaining": [
-      "699 of 1,857 stored originals await byte verification. Mathematical glyphs require source images.",
-      "Two historical NEA records, exam dates and answer keys still require original evidence.",
-      "Freight, exact effective date and seedling size/grade are unspecified. Two rubber quotations remain held.",
-      "Thirteen older prices are on hold after review, including 12 in the earlier publication set. One missing ID was restored without a price. Freight and exact effective dates still need evidence."
+      "696 of 1,857 stored originals still need hashes. Check equations against page images before reuse.",
+      "Two historical NEA file identities still lack original evidence. The mock questions have no verified answers.",
+      "RO-2527 remains on hold. Freight and exact effective dates still need verification. Coordinate the estimating release.",
+      "543 folders remain. Check the printed mass flow unit and generator pole convention before reuse."
     ],
     "canonicalSourceAdvanceLanes": 3,
     "workUnits": 4,
-    "closedAt": "2026-12-13T06:41:37Z",
+    "closedAt": "2026-12-15T06:13:25Z",
     "pageTextExtraction": {
       "files": 5,
-      "pages": 49,
+      "pages": 36,
       "pageStates": {
-        "MACHINE_TEXT": 49
+        "MACHINE_TEXT": 36
       },
       "ocrPages": 0,
       "ocrPagesRechecked": 0,
       "sourceReference": "https://nptel.ac.in/courses/105108070"
     }
   },
-  "scannedFolders": 569,
+  "scannedFolders": 570,
   "phases": [
     {
       "phase": "01",
@@ -5070,6 +5072,30 @@ export const livePhase = {
       "lane": "AEC / Local / Main",
       "work": "G076 PART34. Nine Kaski FY 2083/84 per-piece rates checked against two signed schedules. Different grades kept separate. Next PART35.",
       "result": "Provider readback and Main acknowledgement passed."
+    },
+    {
+      "phase": "700",
+      "lane": "MSCH / Local / Main",
+      "work": "7 new catalogue files and 9 indexed pages. The Chilime turbine study includes two design tables. The calculated diameter reduction is 28.78%.",
+      "result": "Source evidence and Main acknowledgement verified."
+    },
+    {
+      "phase": "701",
+      "lane": "MSCS / Local / Main",
+      "work": "24 elasticity pages and four worked examples. Three newly checked files matched existing content. 1,161 originals checked, 883 distinct.",
+      "result": "Source evidence and Main acknowledgement verified."
+    },
+    {
+      "phase": "702",
+      "lane": "LSA / Local / Main",
+      "work": "36 questions across three mock papers worth 300 marks. Each repeated panel was counted once. 205 questions reviewed since Run 64.",
+      "result": "Source evidence and Main acknowledgement verified."
+    },
+    {
+      "phase": "703",
+      "lane": "AEC / Local / Main",
+      "work": "9 new nursery rates. All 13 disputed readings are resolved in the master, including the missing amount for RO-2383.",
+      "result": "Source evidence and Main acknowledgement verified."
     }
   ]
 };
